@@ -240,7 +240,7 @@ hl(0, "@tag.attribute",   { fg = c.blu })
 hl(0, "@tag.delimiter",   { fg = c.c07 })
 
 hl(0, "@text",            { fg = c.c10 })
-hl(0, "@text.title",      { fg = c.blk, bold = true })
+hl(0, "@text.title",      { fg = c.c08, bold = true })
 hl(0, "@text.literal",    { fg = c.grb })
 hl(0, "@text.uri",        { fg = c.blu, underline = true })
 hl(0, "@text.reference",  { fg = c.prp })
@@ -355,10 +355,10 @@ hl(0, "WhichKeySeparator",    { fg = c.c07 })
 hl(0, "WhichKeyFloat",        { bg = c.c01 })
 
 hl(0, "CodeBlock", {           bg="#0a1f29" })  -- headlines (200, 60, 10)
-hl(0, "Headline1", { fg=c.blk, bg=c.c06 })
-hl(0, "Headline2", { fg=c.blk, bg=c.c06 })
-hl(0, "Headline3", { fg=c.blk, bg=c.c04 })
-hl(0, "Headline4", { fg=c.c08, bg=c.c02 })
+hl(0, "Headline1", { fg=c.c08, bg=c.c03 })
+hl(0, "Headline2", { fg=c.c08, bg=c.c03 })
+hl(0, "Headline3", { fg=c.c08, bg=c.c02 })
+hl(0, "Headline4", { fg=c.c08, bg=c.c01 })
 hl(0, "Dash",      { fg=c.c05, bg=c.c00 })
 
 hl(0, "MoltenCell", {})                       -- molten, defaults to CursorLine, but don't want that
