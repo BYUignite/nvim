@@ -512,6 +512,10 @@ require("render_latex").setup({
         font_size = 14,
     },
 })
+vim.api.nvim_clear_autocmds({
+    group = "render-latex",
+    event = "FocusLost",
+})
 
 --===================== molten run code blocks
 
