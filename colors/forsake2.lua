@@ -245,6 +245,11 @@ hl(0, "@text.literal",    { fg = c.grb })
 hl(0, "@text.uri",        { fg = c.blu, underline = true })
 hl(0, "@text.reference",  { fg = c.prp })
 
+hl(0, "@markup.heading.1.markdown",  { fg = c.c08, bg=c.c03 }) -- render_markdown plugin
+hl(0, "@markup.heading.2.markdown",  { fg = c.c08, bg=c.c03 })
+hl(0, "@markup.heading.3.markdown",  { fg = c.c08, bg=c.c02 })
+hl(0, "@markup.heading.3.markdown",  { fg = c.c08, bg=c.c01 })
+
 ------------------- cmake
 
 hl(0, "cmakeKWset",                              Normal)
@@ -360,6 +365,17 @@ hl(0, "Headline2", { fg=c.c08, bg=c.c03 })
 hl(0, "Headline3", { fg=c.c08, bg=c.c02 })
 hl(0, "Headline4", { fg=c.c08, bg=c.c01 })
 hl(0, "Dash",      { fg=c.c05, bg=c.c00 })
+
+hl(0, "RenderMarkdownCode", { bg="#0a1f29" })   -- render_markdown plugin
+hl(0, "RenderMarkdownH1",   { fg=c.c08 })
+hl(0, "RenderMarkdownH1Bg", { bg=c.c03 })
+hl(0, "RenderMarkdownH2",   { fg=c.c08 })
+hl(0, "RenderMarkdownH2Bg", { bg=c.c03 })
+hl(0, "RenderMarkdownH3",   { fg=c.c08 })
+hl(0, "RenderMarkdownH3Bg", { bg=c.c02 })
+hl(0, "RenderMarkdownH4",   { fg=c.c08 })
+hl(0, "RenderMarkdownH4Bg", { bg=c.c01 })
+hl(0, "RenderMarkdownDash", { fg=c.c05, bold=true})
 
 hl(0, "MoltenCell", {})                       -- molten, defaults to CursorLine, but don't want that
 

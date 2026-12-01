@@ -84,6 +84,8 @@ require("keymaps")                        -- runs file lua/keymaps.lua
 
 vim.cmd("rsh")                            -- read the shada file that stores globals (LASTCM); normally read after this file; see :h initialization
 
+--vim.cmd("colorscheme repent2")
+
 if g.LASTCM == "forsake" then
    vim.cmd("colorscheme forsake")
    g.LASTCM = "forsake"

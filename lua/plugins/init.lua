@@ -21,51 +21,50 @@ end })
 -- install the plugins
 
 vim.pack.add({
-    "https://github.com/BYUignite/forsake-repent",                 -- colormap
-    "https://github.com/nvim-tree/nvim-web-devicons",              -- for file icons for barbar, telescope, etc.
-    "https://github.com/romgrk/barbar.nvim",                       -- buffer tabs at top
+    "https://github.com/BYUignite/forsake-repent",                  -- colormap
+    "https://github.com/nvim-tree/nvim-web-devicons",               -- for file icons for barbar, telescope, etc.
+    "https://github.com/romgrk/barbar.nvim",                        -- buffer tabs at top
 
-    "https://github.com/alexghergh/nvim-tmux-navigation",          -- seemless integration with tmux
-    "https://github.com/karb94/neoscroll.nvim",                    -- smooth scrolling
-    "https://github.com/0x00-ketsu/maximizer.nvim",                -- maximize current window split
-    "https://github.com/kassio/neoterm",                           -- open/close terminal easily; positioning
-    "https://github.com/max397574/better-escape.nvim",             -- escape from terminal
+    "https://github.com/alexghergh/nvim-tmux-navigation",           -- seemless integration with tmux
+    "https://github.com/karb94/neoscroll.nvim",                     -- smooth scrolling
+    "https://github.com/0x00-ketsu/maximizer.nvim",                 -- maximize current window split
+    "https://github.com/kassio/neoterm",                            -- open/close terminal easily; positioning
+    "https://github.com/max397574/better-escape.nvim",              -- escape from terminal
 
-    "https://github.com/derektata/lorem.nvim",                     -- lorem-ipsum: just type loremX followed by space inline in insert mode to get X words, or loremXp to get X paragraphs
-    "https://github.com/brenoprata10/nvim-highlight-colors",       -- show colors for color codes
-    "https://github.com/vim-scripts/a.vim",                        -- switch between header and source
-    "https://github.com/lervag/vimtex",                            -- latex tools
-    "https://github.com/iamcco/markdown-preview.nvim",             -- <leader>v to preview markdown files in browser
-    "https://github.com/lukas-reineke/headlines.nvim",             -- format markdown and quarto
-    "https://github.com/tpope/vim-fugitive",                       -- git stuff
-    "https://github.com/lewis6991/gitsigns.nvim",                  -- indicate git changes in left column
-    "https://github.com/windwp/nvim-autopairs",                    -- auto pairing of (), [], etc.
-    "https://github.com/nvim-treesitter/nvim-treesitter",          -- treesitter!
+    "https://github.com/derektata/lorem.nvim",                      -- lorem-ipsum: just type loremX followed by space inline in insert mode to get X words, or loremXp to get X paragraphs
+    "https://github.com/brenoprata10/nvim-highlight-colors",        -- show colors for color codes
+    "https://github.com/vim-scripts/a.vim",                         -- switch between header and source
+    "https://github.com/lervag/vimtex",                             -- latex tools
+    "https://github.com/iamcco/markdown-preview.nvim",              -- <leader>v to preview markdown files in browser
+    "https://github.com/MeanderingProgrammer/render-markdown.nvim", -- render markdown in the terminal
+    "https://github.com/techwizrd/render-latex.nvim",               -- render latex math in markdown/quarto files
+    "https://github.com/tpope/vim-fugitive",                        -- git stuff
+    "https://github.com/lewis6991/gitsigns.nvim",                   -- indicate git changes in left column
+    "https://github.com/windwp/nvim-autopairs",                     -- auto pairing of (), [], etc.
+    "https://github.com/nvim-treesitter/nvim-treesitter",           -- treesitter!
 
-    "https://github.com/nvim-lua/plenary.nvim",                    -- helpers needed for other plugins
-    "https://github.com/mikavilpas/yazi.nvim",                     -- file manager (needs plenary)
-    "https://github.com/nvim-telescope/telescope.nvim",            -- find files, grep, etc. (needs plenary)
+    "https://github.com/nvim-lua/plenary.nvim",                     -- helpers needed for other plugins
+    "https://github.com/mikavilpas/yazi.nvim",                      -- file manager (needs plenary)
+    "https://github.com/nvim-telescope/telescope.nvim",             -- find files, grep, etc. (needs plenary)
     --"https://github.com/dmtrKovalenko/fff.nvim",
 
-    "https://github.com/neovim/nvim-lspconfig",                    -- lsp server configurations
-    "https://github.com/williamboman/mason.nvim",                  -- installs language servers
-    "https://github.com/L3MON4D3/LuaSnip",                         -- snippets
+    "https://github.com/neovim/nvim-lspconfig",                     -- lsp server configurations
+    "https://github.com/williamboman/mason.nvim",                   -- installs language servers
+    "https://github.com/L3MON4D3/LuaSnip",                          -- snippets
 
-    "https://github.com/hrsh7th/nvim-cmp",                         -- completion
-    "https://github.com/hrsh7th/cmp-nvim-lsp",                     -- LSP completion source
-    "https://github.com/hrsh7th/cmp-buffer",                       -- buffer completion source
-    "https://github.com/hrsh7th/cmp-path",                         -- path completion source
-    "https://github.com/saadparwaiz1/cmp_luasnip",                 -- LuaSnip completion source
+    "https://github.com/hrsh7th/nvim-cmp",                          -- completion
+    "https://github.com/hrsh7th/cmp-nvim-lsp",                      -- LSP completion source
+    "https://github.com/hrsh7th/cmp-buffer",                        -- buffer completion source
+    "https://github.com/hrsh7th/cmp-path",                          -- path completion source
+    "https://github.com/saadparwaiz1/cmp_luasnip",                  -- LuaSnip completion source
 
-    "https://github.com/vhyrro/luarocks.nvim",                     -- for running code in quarto/markdown cells
-    "https://github.com/3rd/image.nvim",                           -- for running code in quarto/markdown cells
-    "https://github.com/benlubas/molten-nvim",                     -- for running code in quarto/markdown cells
-    "https://github.com/benlubas/otter.nvim",                      -- for running code in quarto/markdown cells
-    "https://github.com/quarto-dev/quarto-nvim",                   -- for running code in quarto/markdown cells
+    "https://github.com/vhyrro/luarocks.nvim",                      -- for running code in quarto/markdown cells
+    "https://github.com/3rd/image.nvim",                            -- for running code in quarto/markdown cells
+    "https://github.com/benlubas/molten-nvim",                      -- for running code in quarto/markdown cells
+    "https://github.com/benlubas/otter.nvim",                       -- for running code in quarto/markdown cells
+    "https://github.com/quarto-dev/quarto-nvim",                    -- for running code in quarto/markdown cells
 
-    --"https://github.com/github/copilot.vim",                       -- copilot: ghost text completion (separate from cmp completion items)
-
-    "https://github.com/techwizrd/render-latex.nvim",              -- render latex math in markdown/quarto files
+    --"https://github.com/github/copilot.vim",                        -- copilot: ghost text completion (separate from cmp completion items)
 })
 
 --=============================================================================
@@ -137,56 +136,32 @@ vim.g.vimtex_compiler_progname = 'nvr'
 
 vim.fn["mkdp#util#install"]()
 
---===================== headlines
+----===================== render-markdown
 
-require('headlines').setup({
-  quarto = {
-      dash_string = "⚯",
-      headline_highlights = { "Headline1", "Headline2", "Headline3", "Headline4" },
-      query = vim.treesitter.query.parse(
-          'markdown', 
-          [[
-          (atx_heading [
-          (atx_h1_marker)
-          (atx_h2_marker)
-          (atx_h3_marker)
-          (atx_h4_marker)
-          (atx_h5_marker)
-          (atx_h6_marker)
-          ] @headline)
-          (thematic_break) @dash
-          (fenced_code_block) @codeblock
-          (block_quote_marker) @quote
-          (block_quote (paragraph (inline (block_continuation) @quote)))
-          (block_quote (paragraph (block_continuation) @quote))
-          (block_quote (block_continuation) @quote)
-          ]]
-      ),
-      bullet_highlights = {
-          "@text.title.1.marker.markdown",
-          "@text.title.2.marker.markdown",
-          "@text.title.3.marker.markdown",
-          "@text.title.4.marker.markdown",
-          "@text.title.5.marker.markdown",
-          "@text.title.6.marker.markdown",
-      },
-
-      bullets = { "●", "◉", "◎", "○"  },
-      codeblock_highlight = "CodeBlock",
-      dash_highlight = "Dash",
-      dash_string = "-",
-      quote_highlight = "Quote",
-      quote_string = "┃",
-      fat_headlines = true,
-      fat_headline_lower_string = "▀",
-      fat_headline_upper_string = "▄",
-      treesitter_language = 'markdown',
-  },
-  markdown = {                      -- use defaults with changes here
-      dash_string = "⚯",
-      headline_highlights = { "Headline1", "Headline2", "Headline3", "Headline4" },
-  },
+require('render-markdown').setup({
+    file_types = { "markdown", "quarto" },
+    pipe_table = {
+        preset = 'round', -- Options: 'none', 'round', 'double', 'heavy'
+        cell = 'padded',  -- Options: 'padded', 'trimmed', 'raw', 'overlay'
+    },
+    heading = {
+        icons = { "● ", "◉ ", "◎ ", "○ "  },
+        sign = false,
+        above = "▄",
+        below = "▀",
+        left_pad = 1,
+        border = true,
+    },
+    code = {
+        sign = false,
+        language = false,
+        left_pad = 1,
+    },
+    dash = { icon = "⚯", },
+    bullet = { icons = { '●', '○', '◆', '◇' }, },   -- default
+    pipe_table = { grid=true, },
 })
+
 
 --===================== vim-fugitive
 -- no config needed
