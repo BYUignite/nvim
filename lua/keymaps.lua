@@ -104,10 +104,15 @@ map({"i", "n", "t"}, "<leader>t", ":Ttoggle<CR>", {desc = "Custom toggle termina
 --=============================================================================
 ------ nvim_tmux_navigation plugin
 
-map("n", "<C-h>", ":NvimTmuxNavigateLeft<CR>",  {desc = "Tmux go left"})
-map("n", "<C-j>", ":NvimTmuxNavigateDown<CR>",  {desc = "Tmux go down"})
-map("n", "<C-k>", ":NvimTmuxNavigateUp<CR>",    {desc = "Tmux go up"})
-map("n", "<C-l>", ":NvimTmuxNavigateRight<CR>", {desc = "Tmux go right"})
+local in_rex = vim.env.REX_SESSION and vim.env.REX_SESSION ~= ""
+local in_tmux = vim.env.TMUX and vim.env.TMUX ~= ""
+
+if not in_rex and in_tmux then
+    map("n", "<C-h>", ":NvimTmuxNavigateLeft<CR>",  {desc = "Tmux go left"})
+    map("n", "<C-j>", ":NvimTmuxNavigateDown<CR>",  {desc = "Tmux go down"})
+    map("n", "<C-k>", ":NvimTmuxNavigateUp<CR>",    {desc = "Tmux go up"})
+    map("n", "<C-l>", ":NvimTmuxNavigateRight<CR>", {desc = "Tmux go right"})
+end
 
 --=============================================================================
 ------ barbar plugin (buffers)

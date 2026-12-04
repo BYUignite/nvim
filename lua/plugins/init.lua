@@ -26,6 +26,7 @@ vim.pack.add({
     "https://github.com/romgrk/barbar.nvim",                        -- buffer tabs at top
 
     "https://github.com/alexghergh/nvim-tmux-navigation",           -- seemless integration with tmux
+    "https://github.com/baggiponte/rex-navigator.nvim",             -- seemless integration with rex
     "https://github.com/karb94/neoscroll.nvim",                     -- smooth scrolling
     "https://github.com/0x00-ketsu/maximizer.nvim",                 -- maximize current window split
     "https://github.com/kassio/neoterm",                            -- open/close terminal easily; positioning
@@ -92,9 +93,10 @@ vim.pack.add({
 require("barbar").setup( { icons = {filetype = {custom_colors=true, enabled=true}} } )
 vim.g.barbar_auto_setup = false
 
---===================== nvim-tmux-navigation
+--===================== nvim-tmux-navigation, rex-navigator
 
 require("nvim-tmux-navigation").setup({ disable_when_zoomed = true })
+require('rex-navigator').setup()
 
 --===================== neoscroll
 
