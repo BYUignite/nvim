@@ -129,10 +129,15 @@ require("nvim-highlight-colors").setup({})
 
 --===================== vimtex
 
-vim.g.vimtex_view_method = 'skim'
 vim.g.tex_flavor = 'latex'
 vim.g.vimtex_quickfix_autoclose_after_keystrokes = 1
 vim.g.vimtex_compiler_progname = 'nvr'
+
+--vim.g.vimtex_view_method = 'skim'            -- use skim app or lines below for terminal split
+vim.g.vimtex_view_method = 'general'
+vim.g.vimtex_view_general_viewer = 'rex'
+vim.g.vimtex_view_general_options = "split --split=right --focus=false -- termpdf -w @pdf"
+vim.g.vimtex_view_automatic = 0
 
 --===================== markdown preview
 

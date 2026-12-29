@@ -33,6 +33,7 @@ map("n", "<leader>v", function()
     if vim.bo.filetype == "tex" then
         vim.cmd("write")
         vim.cmd("VimtexCompile")
+        vim.cmd("VimtexView")
     end
 end, {desc = "run view commands: markdown, latex"})
 
